@@ -1,0 +1,33 @@
+{
+  "questTemplates": [
+    { "chore": "vacuum",       "title": "Defeat the Dust Bunnies",    "desc": "The living room is overrun! Grab the vacuum and vanquish every last dust bunny hiding under the couch.", "emoji": "🌪️", "xp": 50, "rarity": "common" },
+    { "chore": "dishes",       "title": "The Great Dish Dragon",      "desc": "A fearsome pile of dishes guards the kitchen sink. Wash them all and restore peace to the realm.", "emoji": "🐉", "xp": 40, "rarity": "common" },
+    { "chore": "laundry",      "title": "Mount Laundry Expedition",   "desc": "The laundry mountain grows taller every day. Sort, fold, and conquer it before it reaches the ceiling!", "emoji": "🏔️", "xp": 60, "rarity": "rare" },
+    { "chore": "trash",        "title": "Banish the Stinky Goblin",   "desc": "The trash goblin has taken over the kitchen. Take out the bins and send him back to the dumpster dimension.", "emoji": "🗑️", "xp": 30, "rarity": "common" },
+    { "chore": "bedroom",      "title": "Tame the Chaos Chamber",     "desc": "Your bedroom has become a wild jungle of stuff. Tame it — make the bed, pick up the floor, restore order.", "emoji": "🛏️", "xp": 45, "rarity": "common" },
+    { "chore": "bathroom",     "title": "Scrub the Slime Dungeon",    "desc": "The bathroom slime monster is growing. Scrub the sink, wipe the mirror, and defeat it once and for all.", "emoji": "🚿", "xp": 55, "rarity": "rare" },
+    { "chore": "garden",       "title": "The Weed Witch's Curse",     "desc": "The Weed Witch has cursed the garden! Pull every weed and break her spell before sundown.", "emoji": "🌿", "xp": 70, "rarity": "rare" },
+    { "chore": "cooking",      "title": "Junior Chef Challenge",      "desc": "The kingdom needs feeding! Help prepare tonight's meal and earn the title of Junior Chef.", "emoji": "👨‍🍳", "xp": 80, "rarity": "epic" },
+    { "chore": "pet",          "title": "Guardian of the Furry Beast","desc": "The family pet needs a hero! Feed, water, and care for them — they're counting on you.", "emoji": "🐾", "xp": 35, "rarity": "common" },
+    { "chore": "homework",     "title": "The Knowledge Dungeon",      "desc": "Deep in the Knowledge Dungeon lies your homework. Complete every quest inside and level up your brain!", "emoji": "📚", "xp": 90, "rarity": "epic" },
+    { "chore": "groceries",    "title": "The Supply Run",             "desc": "The village stores are running low! Help unpack the groceries and restock the kingdom's supplies.", "emoji": "🛒", "xp": 40, "rarity": "common" },
+    { "chore": "windows",      "title": "The Crystal Clear Mission",  "desc": "The castle windows are foggy and grim. Polish them until they sparkle like diamonds.", "emoji": "✨", "xp": 50, "rarity": "rare" }
+  ],
+  "rewards": [
+    { "id": "screen_30",  "label": "30 min screen time",  "emoji": "📱", "cost": 50  },
+    { "id": "screen_60",  "label": "1 hour screen time",  "emoji": "🎮", "cost": 90  },
+    { "id": "allowance",  "label": "$1 allowance",        "emoji": "💰", "cost": 100 },
+    { "id": "dessert",    "label": "Choose tonight's dessert", "emoji": "🍦", "cost": 60 },
+    { "id": "bedtime",    "label": "30 min late bedtime", "emoji": "🌙", "cost": 80  },
+    { "id": "movie",      "label": "Pick the family movie","emoji": "🎬", "cost": 70  },
+    { "id": "friend",     "label": "Friend sleepover",    "emoji": "🏕️", "cost": 200 },
+    { "id": "outing",     "label": "Special outing",      "emoji": "🎡", "cost": 300 }
+  ],
+  "negotiationResponses": [
+    { "trigger": "unfair",   "response": "Mom set this quest because it helps the whole family. She said: '{rule}'. You've got this — and {xp} XP is waiting for you!" },
+    { "trigger": "hard",     "response": "It might feel tough, but Mom believes you can do it! She said: '{rule}'. Break it into small steps and you'll be done before you know it." },
+    { "trigger": "boring",   "response": "Even heroes do boring things sometimes! Mom's rule: '{rule}'. The faster you finish, the sooner you get to the fun stuff." },
+    { "trigger": "why",      "response": "Great question! Mom said: '{rule}'. When everyone helps, the whole family wins — including you." },
+    { "trigger": "later",    "response": "Mom's rule is: '{rule}'. Quests don't complete themselves! Finish now and your XP will be waiting." }
+  ]
+}
